@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProject, projects } from "@/lib/projects";
-import { FavoteButton } from "@/components/FavoriteButton";
 import FavoriteButton from "./favorite-button";
 
 export function generateStaticParams() {
